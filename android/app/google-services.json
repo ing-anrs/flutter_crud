@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676546670090",
+    "project_id": "flutter-crud-5dc32",
+    "storage_bucket": "flutter-crud-5dc32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676546670090:android:5ce6e138145c6b8042f9f3",
+        "android_client_info": {
+          "package_name": "com.example.flutter_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSwXuj4zijUXhTPkleYZN_jSRIKFp7Hbg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
